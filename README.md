@@ -1,7 +1,3 @@
-# Memory-Nonlinear State Models
-
-
----
 
 ![Neural training trajectory](assets/scale_up_val_ppl.png)
 
@@ -10,8 +6,6 @@ on enwik8, Memory-NLS descends monotonically to a stable plateau; Transformer
 without the structural mechanism crashes catastrophically at step 28000 and
 never fully recovers. The structural form is operative across substrates as
 different as 3D field dynamics and neural network optimization.*
-
----
 
 **Optimization-dynamics anti-collapse** (70M parameters, enwik8, 50,000 training steps):
 
@@ -23,8 +17,4 @@ different as 3D field dynamics and neural network optimization.*
 | Trajectory shape | Monotonic descent + plateau | Descent → crash → partial recovery |
 
 
----
-
-
-All results use fixed random seeds and reproduce bit-for-bit on identical hardware (NVIDIA RTX 4060 Laptop GPU, Arch Linux, CUDA 12.x).
-
+~~~
