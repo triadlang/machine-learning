@@ -15,3 +15,6 @@ different as 3D field dynamics and neural network optimization.*
 | Min val perplexity | 3.86 (step 48000) | 2.54 (step 22500) |
 | Catastrophic collapse | None | Step 28000–34000, peak ppl 27.17 |
 | Trajectory shape | Monotonic descent + plateau | Descent → crash → partial recovery |
+
+
+https://huggingface.co/TriadLang
